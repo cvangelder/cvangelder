@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>כנס אחיות 2026 - אחיות העתיד | דובאי</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Assistant:wght@200;400;700&family=Heebo:wght@300;500;800&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Assistant', 'Heebo', sans-serif;
+            scroll-behavior: smooth;
+        }
+        .hero-gradient {
+            background: linear-gradient(135deg, rgba(15, 23, 42, 0.9) 0%, rgba(30, 58, 138, 0.8) 100%), 
+                        url('https://images.unsplash.com/photo-1512453979798-5ea266f8880c?auto=format&fit=crop&q=80&w=1920');
+            background-size: cover;
+            background-position: center;
+        }
+        .glass {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+        .gold-text {
+            background: linear-gradient(to right, #bf953f, #fcf6ba, #b38728, #fbf5b7, #aa771c);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .card-hover:hover {
+            transform: translateY(-5px);
+            transition: all 0.3s ease;
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-900">
+
+    <!-- Header / Navigation -->
+    <header class="fixed w-full z-50 bg-white/80 backdrop-blur-md shadow-sm">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="text-2xl font-extrabold tracking-tighter text-blue-900">אחיות<span class="text-blue-500">2026</span></div>
+            <nav class="hidden md:flex space-x-reverse space-x-8 font-medium text-slate-600">
+                <a href="#about" class="hover:text-blue-600 transition">אודות</a>
+                <a href="#program" class="hover:text-blue-600 transition">הכנס</a>
+                <a href="#accommodation" class="hover:text-blue-600 transition">אירוח</a>
+                <a href="#register" class="bg-blue-600 text-white px-6 py-2 rounded-full hover:bg-blue-700 transition">הירשמו עכשיו</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero-gradient min-h-screen flex items-center justify-center text-white pt-20">
+        <div class="container mx-auto px-6 text-center">
+            <h2 class="text-xl md:text-2xl mb-4 font-light tracking-widest uppercase">הפסגה המקצועית של השנה</h2>
+            <h1 class="text-5xl md:text-7xl font-extrabold mb-6 leading-tight">
+                כנס אחיות העתיד <br>
+                <span class="gold-text">דובאי 2026</span>
+            </h1>
+            <p class="text-lg md:text-xl mb-10 max-w-2xl mx-auto font-light leading-relaxed">
+                הצטרפו למסע מרתק אל עולם ה-Gen AI ברפואה. שלושה ימים של חדשנות, יוקרה והשראה במרכז הפועם של העולם.
+            </p>
+            <div class="flex flex-col md:flex-row gap-4 justify-center">
+                <a href="#register" class="bg-blue-600 hover:bg-blue-700 text-white px-10 py-4 rounded-full text-lg font-bold transition-all shadow-lg">להבטחת מקום בכנס</a>
+                <a href="#program" class="glass text-white px-10 py-4 rounded-full text-lg font-bold hover:bg-white/20 transition-all">לצפייה בתוכנית</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="about" class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="grid md:grid-cols-3 gap-12 text-center">
+                <div class="card-hover p-8 rounded-2xl bg-blue-50">
+                    <div class="text-4xl mb-4">🤖</div>
+                    <h3 class="text-xl font-bold mb-4">מהפכת ה-Gen AI</h3>
+                    <p class="text-slate-600 leading-relaxed">נלמד כיצד בינה מלאכותית יוצרת משנה את תפקיד האחות, מייעלת תהליכים ומצילה חיים.</p>
+                </div>
+                <div class="card-hover p-8 rounded-2xl bg-blue-50">
+                    <div class="text-4xl mb-4">🏙️</div>
+                    <h3 class="text-xl font-bold mb-4">דובאי היוקרתית</h3>
+                    <p class="text-slate-600 leading-relaxed">הכנס יתקיים באולם מפואר במרכז דובאי, הכולל את הטכנולוגיות המתקדמות בעולם.</p>
+                </div>
+                <div class="card-hover p-8 rounded-2xl bg-blue-50">
+                    <div class="text-4xl mb-4">✈️</div>
+                    <h3 class="text-xl font-bold mb-4">הכל כלול</h3>
+                    <p class="text-slate-600 leading-relaxed">טיסות הלוך ושוב, אירוח סוף שבוע מלא במלון 5 כוכבים וסיורים בעיר.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Accommodation Section -->
+    <section id="accommodation" class="py-20 bg-slate-900 text-white overflow-hidden">
+        <div class="container mx-auto px-6 flex flex-col md:flex-row items-center gap-16">
+            <div class="md:w-1/2">
+                <h2 class="text-3xl md:text-4xl font-bold mb-6">אירוח בסטנדרט של מלכים</h2>
+                <p class="text-slate-400 text-lg mb-8 leading-relaxed">
+                    אנחנו מאמינים שהשראה מגיעה מתוך רוגע. המשתתפים יתארחו במלון יוקרה הממוקם בלב העיר, עם נוף עוצר נשימה למזרקות של דובאי ולבורג' ח'ליפה.
+                </p>
+                <ul class="space-y-4">
+                    <li class="flex items-center gap-3">
+                        <span class="text-blue-400">✓</span>
+                        מלון 5 כוכבים דה-לקס
+                    </li>
+                    <li class="flex items-center gap-3">
+                        <span class="text-blue-400">✓</span>
+                        <strong>כשר למהדרין:</strong> ארוחות שף גורמה כשרות לאורך כל השהות
+                    </li>
+                    <li class="flex items-center gap-3">
+                        <span class="text-blue-400">✓</span>
+                        ספא, בריכה ומתחמי כושר לשימוש חופשי
+                    </li>
+                </ul>
+            </div>
+            <div class="md:w-1/2 relative">
+                <img src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&q=80&w=800" alt="Hotel Room" class="rounded-2xl shadow-2xl">
+                <div class="absolute -bottom-6 -right-6 bg-blue-600 p-6 rounded-2xl hidden md:block">
+                    <p class="text-2xl font-bold">כשר למהדרין</p>
+                    <p class="text-sm opacity-80">חוויה קולינרית ללא פשרות</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Form Section -->
+    <section id="register" class="py-20 bg-blue-600">
+        <div class="container mx-auto px-6 max-w-4xl">
+            <div class="bg-white rounded-3xl shadow-2xl p-8 md:p-12">
+                <div class="text-center mb-10">
+                    <h2 class="text-3xl font-bold text-slate-900 mb-2">הבטיחו את מקומכם בכנס</h2>
+                    <p class="text-slate-500">מספר המקומות מוגבל בהחלט. הירשמו לקבלת פרטים נוספים והצעה אישית.</p>
+                </div>
+                <form onsubmit="event.preventDefault(); document.getElementById('success-msg').classList.remove('hidden');" class="grid md:grid-cols-2 gap-6">
+                    <div class="flex flex-col gap-2">
+                        <label class="font-medium text-slate-700">שם מלא</label>
+                        <input type="text" placeholder="ישראל ישראלי" class="p-4 bg-slate-50 border border-slate-200 rounded-xl focus:ring-2 focus:ring-blue-500 outline-none" required>
+                    </div>
+                    <div class="flex flex-col gap-2">
+                        <label class="font-medium text-slate-700">דואר אלקטרוני</label>
+                        <input type="email" placeholder="email@example.com" class="p-4 bg-slate-50 border border-slate-200 rounded-xl focus:ring-2 focus:ring-blue-500 outline-none" required>
+                    </div>
+                    <div class="flex flex-col gap-2">
+                        <label class="font-medium text-slate-700">מספר טלפון</label>
+                        <input type="tel" placeholder="050-0000000" class="p-4 bg-slate-50 border border-slate-200 rounded-xl focus:ring-2 focus:ring-blue-500 outline-none" required>
+                    </div>
+                    <div class="flex flex-col gap-2">
+                        <label class="font-medium text-slate-700">מוסד רפואי / מקום עבודה</label>
+                        <input type="text" placeholder="שם המרכז הרפואי" class="p-4 bg-slate-50 border border-slate-200 rounded-xl focus:ring-2 focus:ring-blue-500 outline-none">
+                    </div>
+                    <div class="md:col-span-2">
+                        <button type="submit" class="w-full bg-slate-900 text-white font-bold py-5 rounded-xl hover:bg-slate-800 transition shadow-lg text-lg">שילחו לי פרטים והצעה למייל</button>
+                    </div>
+                </form>
+                <div id="success-msg" class="hidden mt-6 p-4 bg-green-100 text-green-800 rounded-xl text-center font-bold">
+                    תודה! פנייתך התקבלה, נציג יחזור אליך בקרוב עם כל הפרטים.
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-10 bg-white border-t border-slate-200">
+        <div class="container mx-auto px-6 text-center text-slate-500">
+            <p>© 2026 כנס אחיות העתיד - דובאי. כל הזכויות שמורות.</p>
+            <div class="mt-4 flex justify-center space-x-reverse space-x-6">
+                <a href="#" class="hover:text-blue-600">תקנון</a>
+                <a href="#" class="hover:text-blue-600">פרטיות</a>
+                <a href="#" class="hover:text-blue-600">צור קשר</a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,102 @@
+import { Zap, ZapOff, AlertTriangle, Phone, Battery, Lightbulb } from "lucide-react";
+
+const BlackoutSlide = () => {
+  const impacts = [
+    {
+      icon: ZapOff,
+      title: "הפסקת חשמל ממושכת",
+      description: "פגיעה בתשתיות חשמל לימים ארוכים",
+    },
+    {
+      icon: Phone,
+      title: "קריסת תקשורת",
+      description: "פגיעה ברשתות סלולר ואינטרנט",
+    },
+    {
+      icon: Battery,
+      title: "ציוד רפואי חשמלי",
+      description: "מכשירי הנשמה, דיאליזה ביתית, מרכזיות חמצן",
+    },
+    {
+      icon: AlertTriangle,
+      title: "שרשרת אספקה",
+      description: "פגיעה בקירור תרופות ואספקת מזון",
+    },
+  ];
+
+  const actions = [
+    "מיפוי מטופלים תלויי חשמל (מכשירי הנשמה, דיאליזה)",
+    "וידוא גיבוי חשמלי למרפאות קריטיות",
+    "הכנת רשימות תרופות קריטיות שדורשות קירור",
+    "תיאום עם רשויות מקומיות לפינוי במידת הצורך",
+    "הכנת אמצעי תקשורת חלופיים (רדיו, לוויין)",
+  ];
+
+  return (
+    <div className="space-y-8">
+      <div className="text-center mb-12">
+        <span className="inline-block px-4 py-1 rounded-full bg-accent/20 text-accent text-sm font-medium mb-4">
+          תרחיש קיצון
+        </span>
+        <h2 className="text-4xl md:text-5xl font-bold text-gradient mb-4">
+          תרחיש עלטה - הפסקת חשמל ארצית
+        </h2>
+        <p className="text-xl text-muted-foreground max-w-3xl mx-auto">
+          היערכות לתרחיש של פגיעה בתשתיות החשמל הלאומיות
+        </p>
+      </div>
+
+      <div className="grid md:grid-cols-2 gap-6">
+        {impacts.map((impact, index) => (
+          <div
+            key={index}
+            className="gradient-card rounded-xl p-6 border border-border shadow-card animate-scale-in"
+            style={{ animationDelay: `${index * 0.1}s` }}
+          >
+            <div className="flex items-start gap-4">
+              <div className="p-3 rounded-lg bg-accent/20">
+                <impact.icon className="w-6 h-6 text-accent" />
+              </div>
+              <div className="flex-1">
+                <h3 className="text-xl font-semibold text-foreground mb-2">
+                  {impact.title}
+                </h3>
+                <p className="text-muted-foreground">
+                  {impact.description}
+                </p>
+              </div>
+            </div>
+          </div>
+        ))}
+      </div>
+
+      <div className="gradient-card rounded-2xl p-8 border border-border shadow-card animate-fade-in" style={{ animationDelay: "0.5s" }}>
+        <div className="flex items-center gap-3 mb-6">
+          <div className="p-3 rounded-lg bg-warning/20">
+            <Lightbulb className="w-6 h-6 text-warning" />
+          </div>
+          <h3 className="text-2xl font-bold text-foreground">פעולות נדרשות מהקופה</h3>
+        </div>
+        <ul className="grid md:grid-cols-2 gap-4">
+          {actions.map((action, index) => (
+            <li
+              key={index}
+              className="flex items-start gap-3 p-4 rounded-lg bg-background/50 border border-border"
+            >
+              <Zap className="w-5 h-5 text-warning flex-shrink-0 mt-0.5" />
+              <span className="text-foreground">{action}</span>
+            </li>
+          ))}
+        </ul>
+      </div>
+
+      <div className="p-6 rounded-xl bg-accent/10 border border-accent/30 animate-fade-in" style={{ animationDelay: "0.7s" }}>
+        <p className="text-center text-foreground">
+          <strong>חשוב:</strong> יש לתעדף מטופלים תלויי חשמל ולוודא תוכנית פינוי מוכנה עבורם
+        </p>
+      </div>
+    </div>
+  );
+};
+
+export default BlackoutSlide;
